@@ -1,0 +1,8 @@
+.godot/
+.import/
+export/
+*.exe
+*.pck
+.claude/
+# GodotSteam ikili dosyalari (buyuk; https://godotsteam.com adresinden kurulur)
+addons/godotsteam/
